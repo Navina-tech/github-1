@@ -3,11 +3,13 @@ body{
     background-color: #060334;
     font-family:sans-serif,Arial, Helvetica;
 }
-div{
+.header{
     display:flex;
     justify-content:space-between;
+    border-bottom:3px solid #09054a;
+    border-radius: 2px 2px;
 }
-div h1{
+.header h1{
     margin-left: 1.2rem;
     color: #08f7fe;
 }
@@ -22,10 +24,69 @@ nav a{
     cursor:pointer;
 }
 nav a.active{
-    border-bottom: 3px solid  #08f7fe ;
+    border-bottom: 4px solid  #08f7fe ;
+    border-radius: 2px 2px  ;
     color: #08f7fe;
 }
 a:hover{
     color: #08f7fe;
 
+}
+h3{
+    margin: 3rem 2rem 0rem 2rem;
+    padding: 2rem 2rem 0rem 2rem;
+    letter-spacing: 2px;
+   
+    
+}
+.main{
+    color: #ffffff;
+    display:inline-block;
+    margin:0rem 2rem 2rem 2rem;
+    padding: 0rem 2rem 2rem 2rem;
+    width:50%;
+    font-size: 1.3rem;
+    font-weight:normal;
+    
+}
+span{
+    color: #6ea6ff;
+}
+.p1{
+    font-weight: 700;
+    font-size: 3rem;
+    
+    margin-top: 0.5rem;
+}
+.p2{
+    font-size: 1.6rem;
+    font-weight:500;
+    
+}
+
+.change .me{
+    text-decoration: none;
+}
+.change{
+    display: block;
+    margin:0rem 1rem 1rem 4rem;
+    padding: 13px;
+    background-color: #09054a;
+    border:2px solid #6ea6ff;
+    border-radius: 1rem;
+    min-width: 60px;
+    
+
+}
+.me{
+    color: #08f7fe;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight:600;
+    font-style: oblique;
+    
+}
+.me:hover{
+    color: #0b76f9;
+    
 }

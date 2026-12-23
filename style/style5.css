@@ -3,11 +3,13 @@ body{
     background-color: #060334;
     font-family:sans-serif,Arial, Helvetica;
 }
-div{
+.header{
     display:flex;
     justify-content:space-between;
+    border-bottom:3px solid #09054a;
+    border-radius: 2px 2px;
 }
-div h1{
+.header h1{
     margin-left: 1.2rem;
     color: #08f7fe;
 }
