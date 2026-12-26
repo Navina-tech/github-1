@@ -1,21 +1,30 @@
-
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
 body{
     background-color: #060334;
     font-family:sans-serif,Arial, Helvetica;
+    color:#ffffff ;
 }
+/* Header and navigation */
 .header{
     display:flex;
     justify-content:space-between;
     border-bottom:3px solid #09054a;
-    border-radius: 2px 2px;
+    position: static;
+    top: 0;
 }
 .header h1{
-    margin-left: 1.2rem;
+    margin: 1.8rem 0.5rem 1.4rem 1.8rem;
     color: #08f7fe;
 }
 nav {
-    margin-top: 2rem;
-    margin-right: 1.2rem;
+    margin: 2.5rem 0.8rem 1rem 0.5rem;
 }
 nav a{
     text-decoration: none;
@@ -31,3 +40,49 @@ a:hover{
     color: #08f7fe;
 
 }
+/* Main Content*/
+
+main{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap:30px;
+    margin: 5rem;
+    padding: 2rem;
+    font-size: 1.3rem;
+}
+.about-content h1,.about{
+    padding: 1.5rem;
+
+}
+
+.about-card{
+    display: flex;
+    flex-direction: column;
+    
+    background-color:#09054a ;
+    border-radius: 1rem;
+    padding: 1rem;
+
+}
+.about-items{
+    display: flex;
+    flex-direction:row;
+    padding:1.5rem;
+}
+.about-items .des{
+  
+    padding-left: 2rem;
+    line-height: 1.5;
+}
+
+.about-items .item{
+    color: #08f7fe;
+    font-size: 2rem;
+    width: 30px;
+    height: 30px;
+    
+   
+}
+/* .nowrap{
+    white-space: nowrap;
+} */
