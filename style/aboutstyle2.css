@@ -40,15 +40,22 @@ a:hover{
     color: #08f7fe;
 
 }
+
 /* Main Content*/
+
 
 main{
     display: grid;
     grid-template-columns: 50% 50%;
+    align-items: center;
     gap:30px;
     margin: 5rem;
-    padding: 2rem;
+    padding:2rem;
     font-size: 1.3rem;
+
+}
+.about-content{
+    padding: 0rem ;
 }
 .about-content h1,.about{
     padding: 1.5rem;
@@ -64,10 +71,17 @@ main{
     padding: 1rem;
 
 }
+.about{
+    line-height: 1.5;
+}
+
+
+
 .about-items{
     display: flex;
     flex-direction:row;
-    padding:1.5rem;
+    padding: 1rem;
+    
 }
 .about-items .des{
   
@@ -80,9 +94,7 @@ main{
     font-size: 2rem;
     width: 30px;
     height: 30px;
+    text-shadow: 3px 3px 30px #000003;
     
    
 }
-/* .nowrap{
-    white-space: nowrap;
-} */
